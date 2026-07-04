@@ -1,0 +1,32 @@
+{
+  "search_terms": [
+    "Data Analyst",
+    "Datenanalyst",
+    "Business Analyst",
+    "Sales Analyst",
+    "Sales Operations Analyst",
+    "Sales Excellence",
+    "Revenue Operations",
+    "Business Intelligence Analyst",
+    "BI Analyst",
+    "Power BI",
+    "CRM Analyst",
+    "Salesforce Analyst",
+    "Strategy Analyst",
+    "Commercial Analyst",
+    "Performance Analyst",
+    "Reporting Analyst",
+    "Analyst Vertriebssteuerung",
+    "Pricing Analyst"
+  ],
+  "locations": ["Berlin"],
+  "radius_km": 25,
+  "include_remote_germany": true,
+  "published_since_days": 1,
+  "first_run_days": 7,
+  "max_detail_fetches_per_day": 120,
+  "min_score_to_show": 40,
+  "gemini_model": "gemini-2.5-flash",
+  "batch_size": 15,
+  "description_char_limit": 1200
+}
